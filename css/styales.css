@@ -1,0 +1,208 @@
+body {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+}
+
+.mountain {
+  width: 100%;
+  height: 55svh;
+  overflow: hidden;
+  margin: 0;
+}
+
+.mountain img {
+  filter: brightness(50%);
+}
+
+.home-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-info {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: rgb(255, 255, 255);
+}
+
+.profile-info img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.profile-info h1 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.profile-info p {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  margin: 0;
+  font-style: italic;
+}
+.contact {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin: 0;
+  border-top: 5px solid #4a4a4a;
+  padding: 15px;
+  background-color: #2f2f2f;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #e0e0e0;
+}
+
+.contact-item img {
+  width: 20px;
+}
+
+.resume {
+  display: flex;
+  max-width: 1200px;
+  margin: auto;
+  gap: 20px;
+}
+
+.resume h2 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  border-bottom: 2px solid#2f2f2f;
+}
+
+.resume h3 {
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.right {
+  flex: 2;
+  margin: 20px;
+  padding: 40px;
+}
+
+.left {
+  flex: 1;
+  margin: 20px;
+  padding: 40px;
+  border-left: 4px solid #2f2f2f;
+}
+
+.profile {
+  padding-bottom: 20px;
+}
+
+.profile p{
+    text-align: justify;
+}
+
+.experience {
+  padding-bottom: 20px;
+}
+
+.experience p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.experience h4 {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  margin: 0;
+}
+
+.education h4 {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  margin: 0;
+}
+
+.education p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.medsos {
+  padding-bottom: 20px;
+}
+
+.medsos ul {
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.medsos li {
+  list-style: none;
+  padding: 0;
+}
+
+.medsos img {
+  width: 100px;
+  margin: 0;
+  padding: 0;
+}
+
+.skills {
+  padding-bottom: 20px;
+}
+
+.skills .skill-item {
+  margin-bottom: 15px;
+}
+
+.skills .skill-bar {
+  background: #e0e0e0;
+  height: 8px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.skills .skill-level {
+  background: #2f2f2f;
+  height: 100%;
+}
+
+.languages {
+  padding-bottom: 20px;
+}
+
+.languages .skill-item {
+  margin-bottom: 15px;
+}
+
+.languages .skill-bar {
+  background: #e0e0e0;
+  height: 8px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.languages .skill-level {
+  background: #2f2f2f;
+  height: 100%;
+}
+
+.portfolio h3 {
+  text-align: center;
+}
