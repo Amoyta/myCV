@@ -35,6 +35,8 @@ body {
   width: 200px;
   height: 200px;
   border-radius: 50%;
+  object-fit: cover;
+  object-position: center 10%;
   margin-bottom: 20px;
 }
 
@@ -205,4 +207,128 @@ body {
 
 .portfolio h3 {
   text-align: center;
+}
+/* RESPONSIVE DESIGN - MOBILE */
+@media (max-width: 768px) {
+  .resume {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .right {
+    flex: 1;
+    margin: 20px 0;
+    padding: 20px;
+  }
+
+  .left {
+    flex: 1;
+    margin: 20px 0;
+    padding: 20px;
+    border-left: none;
+    border-top: 4px solid #2f2f2f;
+  }
+
+  .profile-info img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .profile-info h1 {
+    font-size: 18px;
+  }
+
+  .profile-info p {
+    font-size: 14px;
+  }
+
+  .contact {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .contact-item {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: center;
+    width: 100%;
+  }
+
+  .medsos img {
+    width: 70px;
+  }
+}
+
+/* RESPONSIVE DESIGN - VERY SMALL MOBILE (< 480px) */
+@media (max-width: 480px) {
+  .profile-info {
+    top: 35%;
+  }
+
+  .profile-info img {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 15px;
+  }
+
+  .profile-info h1 {
+    font-size: 16px;
+    margin: 8px 0;
+  }
+
+  .profile-info p {
+    font-size: 12px;
+  }
+
+  .contact {
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px;
+    border-top: 3px solid #4a4a4a;
+  }
+
+  .contact-item {
+    font-size: 12px;
+  }
+
+  .contact-item img {
+    width: 16px;
+  }
+
+  .right {
+    margin: 15px 0;
+    padding: 15px;
+  }
+
+  .left {
+    margin: 15px 0;
+    padding: 15px;
+  }
+
+  .resume h2 {
+    font-size: 18px;
+  }
+
+  .resume h3 {
+    font-size: 14px;
+  }
+
+  .experience p,
+  .education p {
+    font-size: 12px;
+  }
+
+  .medsos img {
+    width: 60px;
+  }
+
+  .skills .skill-item h3,
+  .languages .skill-item h3 {
+    font-size: 14px;
+  }
+
+  .profile p {
+    font-size: 14px;
+  }
 }
