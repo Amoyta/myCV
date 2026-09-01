@@ -332,3 +332,8 @@ body {
     font-size: 14px;
   }
 }
+
+ul {
+  list-style-type: none;
+  text-align: justify;
+}
